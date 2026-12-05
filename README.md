@@ -1,6 +1,6 @@
 # electerm widget examples
 
-English | [中文](README_CN.md) · [Electerm documentation](https://docs.electerm.org)
+English | [中文](README_CN.md)
 
 Real, working [electerm](https://github.com/electerm/electerm) user widgets. Each one lives in its own
 repository and installs straight from its URL — these are things people actually use, not toy demos.
