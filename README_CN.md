@@ -1,6 +1,6 @@
 # electerm widget examples
 
-[English](README.md) | 中文
+[English](README.md) | 中文 · [Electerm 文档](https://docs.electerm.org)
 
 [electerm](https://github.com/electerm/electerm) 用户自定义 widget（user widget）的真实示例。每个
 widget 一个独立仓库，直接用仓库地址就能装 —— 不是玩具 demo。
